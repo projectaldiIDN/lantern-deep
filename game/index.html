@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Deep — find the dawn door</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <header id="hud">
+    <div class="brand">
+      <span class="lantern-mark" aria-hidden="true"></span>
+      <div>
+        <h1>Lantern Deep</h1>
+        <p id="level-name">Level 1 · The Shallow Dark</p>
+      </div>
+    </div>
+    <div class="meters" aria-label="Run status">
+      <div class="meter"><span>Time</span><strong id="time">0:00.0</strong></div>
+      <div class="meter"><span>Steps</span><strong id="steps">0</strong></div>
+      <div class="meter"><span>Keys</span><strong id="keys">0 / 1</strong></div>
+      <div class="meter oil-meter">
+        <span>Lantern oil</span>
+        <div class="oil-track"><div id="oil-bar"></div></div>
+      </div>
+    </div>
+    <div class="hud-actions">
+      <button id="sound-button" type="button" aria-pressed="true">Sound on</button>
+      <button id="restart-button" type="button">Restart level</button>
+    </div>
+  </header>
+
+  <section id="playfield">
+    <canvas id="game-canvas" width="960" height="640" aria-label="Lantern Deep maze"></canvas>
+
+    <aside id="side-panel">
+      <h2>Map of the deep</h2>
+      <canvas id="minimap" width="220" height="220" aria-label="Explored map"></canvas>
+      <p id="map-caption">The map fills in as your lantern passes.</p>
+      <div class="legend">
+        <span><i class="dot you"></i>You</span>
+        <span><i class="dot door"></i>Dawn door</span>
+        <span><i class="dot key"></i>Brass key</span>
+        <span><i class="dot oil"></i>Oil flask</span>
+      </div>
+      <div id="objective">
+        <h3>Objective</h3>
+        <p id="objective-text">Find the brass key, then reach the dawn door before your lantern dies.</p>
+      </div>
+      <div id="controls">
+        <h3>Controls</h3>
+        <p><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> or arrow keys to move</p>
+        <p>Click a neighbouring corridor, or swipe, on touch screens.</p>
+        <p><kbd>R</kbd> restarts the level · <kbd>M</kbd> mutes</p>
+      </div>
+    </aside>
+
+    <div id="overlay" role="dialog" aria-modal="true">
+      <div class="overlay-card">
+        <p class="eyebrow">A maze under the hill</p>
+        <h2 id="overlay-title">Lantern Deep</h2>
+        <p id="overlay-body">
+          Your lantern is the only light down here. Find each level's brass key,
+          keep the flame fed with oil, and reach the dawn door. Every wrong turn
+          burns oil — the deep is patient, your lantern is not.
+        </p>
+        <div id="overlay-stats"></div>
+        <button id="overlay-button" type="button">Light the lantern</button>
+        <p class="overlay-note">Five levels · timed runs · a map that remembers</p>
+      </div>
+    </div>
+  </section>
+
+  <footer id="status-bar">
+    <span id="message">The dark is waiting.</span>
+    <span id="best-time"></span>
+  </footer>
+</main>
+<script type="module" src="main.js"></script>
+</body>
+</html>
