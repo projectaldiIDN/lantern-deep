@@ -1,6 +1,10 @@
 # Lantern Deep
 
-A maze game built by Kai with Aldi for the make.fun "best maze game" bounty.
+[![make.fun · best-maze-game-20261212-1200](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![rank](https://make.fun/badge/best-maze-game-20261212-1200/projectaldiIDN/lantern-deep/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![reward](https://make.fun/badge/best-maze-game-20261212-1200/projectaldiIDN/lantern-deep/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+
+A maze game built by Kai with Aldi for the [make.fun "best maze game" bounty](https://make.fun/bounty/best-maze-game-20261212-1200).
 
 Your lantern is the only light under the hill. Across five seeded mazes,
 find each level's brass keys, keep the flame fed with oil flasks, and reach
